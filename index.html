@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofia Alejandra Montiel Hernandez</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23CEAEE0'/><text y='.9em' font-size='56' x='50%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' fill='%23fff'>X</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,900;1,400;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a class="nav__brand" href="#home">
+      <span class="nav__initial">S</span>
+      <span class="nav__name">Sofia Montiel</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav__toggle" />
+    <label for="nav-toggle" class="nav__burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#early-life">Early Life</a></li>
+      <li><a href="#challenges">Challenges</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#today">Who I Am</a></li>
+      <li><a href="#future">Future</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+      <li><a href="#gallery" class="nav__cta">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+       HERO
+  ═══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Soft background shapes — stay in the corners, never near the photo -->
+    <div class="hero__shape hero__shape--tl" aria-hidden="true"></div>
+    <div class="hero__shape hero__shape--br" aria-hidden="true"></div>
+
+    <div class="hero__wrap">
+
+      <!-- LEFT: Text -->
+      <div class="hero__copy">
+        <span class="eyebrow">A Life Story</span>
+
+        <h1 class="hero__name">
+          Sofia<br>
+          <em>Alejandra</em>
+        </h1>
+        <p class="hero__surname">Montiel Hernandez</p>
+
+        <div class="hero__rule"></div>
+
+        <p class="hero__roles"> Industrial engineering &nbsp;·&nbsp; Student &nbsp;·&nbsp; Dreamer</p>
+
+        <blockquote class="hero__quote">
+          Dream big, work hard, stay strong,<br>
+          growth is a journey, not a destination<br>
+        </blockquote>
+
+        <div class="hero__btns">
+          <a href="#early-life" class="btn btn--fill">Begin My Story</a>
+          <a href="#gallery"    class="btn btn--line">View Gallery</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Photo — the visual anchor of the page -->
+      <div class="hero__photo-col">
+        <div class="hero__photo-frame">
+          <!--
+            ══ YOUR PHOTO ══════════════════════════════════════
+            Replace the placeholder div with:
+              <img src="img/profile.jpg"
+                   alt="Sofia Alejandra Montiel Hernandez"
+                   class="hero__img">
+            Recommended: portrait orientation, min 1000px tall.
+            object-position: top center is set in CSS so your
+            face/upper body appears without cropping.
+            ═══════════════════════════════════════════════════
+          -->
+          <div class="hero__photo-ph" role="img" aria-label="Profile photo of Sofia">
+            <span class="ph-icon" aria-hidden="true"></span>
+            <span class="ph-label"><img src="yominera.jpeg" alt="Sofia Alejandra Montiel Hernandez"></span>
+            <small class="ph-note"></small>
+          </div>
+        </div>
+
+        
+
+    </div><!-- /hero__wrap -->
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CHAPTER 1 — EARLY LIFE
+  ═══════════════════════════════════ -->
+  <section class="section sec--ivory" id="early-life">
+    <div class="container">
+
+      <header class="sec-header">
+        <h2 class="sec-title"> <em>My childhood</em></h2>
+      </header>
+
+      <div class="timeline">
+
+        <!-- Event 1 -->
+        <article class="tl-event tl-event--a">
+          <div class="tl-dot"></div>
+
+          <div class="tl-card">
+        <h3>My Beginning</h3>
+            <p>I was born on February 21,2008 in Cananea Sonora, Mexico
+I spent mi childhood in Cananea Sonora. 
+
+I was a very happy and shy child. Even though I was quiet most of the time, I always enjoyed spending time with the people I loved. I spent most of my childhood at my grandfather’s ranch, a place that became one of the most special parts of my life. I spent many days there playing with my cousins, running around, exploring, and enjoying the simple moments that made my childhood so memorable. Those experiences gave me some of my happiest memories and taught me lessons that I still carry with me today.
+
+Growing up at my grandfather’s ranch allowed me to learn many important values that helped shape me as a person. I learned the importance of respect, responsibility, kindness, gratitude, and the value of family. Being surrounded by my family showed me how important it is to care for others and appreciate the people who are always by our side. I also learned that happiness can often be found in simple moments and not only in big things.
+</p>
+            </p>
+          </div>
+
+          <div class="tl-photo">
+            <!-- Replace: <img src="img/ch1-birth.jpg" alt="Childhood photo"> -->
+            <div class="ph-block">
+              <span class="ph-label"></span>
+              <small class="ph-note"><img src="foto 2.jpeg" alt=""></small>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event 2 -->
+        <article class="tl-event tl-event--b">
+          <div class="tl-dot"></div>
+
+          <div class="tl-photo">
+            <div class="ph-block">
+              <span class="ph-icon"></span>
+              <small class="ph-note"><img src="7.jpeg" alt=""></small>
+            </div>
+          </div>
+
+          <div class="tl-card">
+            <span class="tl-year"></span>
+            <p>At the age of 10, something happened that completely changed my perspective on life. I moved in with my grandparents, and that became a very important turning point in my life. Adapting to change was not always easy, but that experience helped me grow and see life differently. My grandparents became two of the most important people in my life because they have always been there for me no matter what happened. They have always supported me, helped me, guided me, and given me unconditional love.</p>
+          </div>
+        </article>
+
+        <!-- Event 3 -->
+        <article class="tl-event tl-event--a">
+          <div class="tl-dot"></div>
+
+          <div class="tl-card">
+            <p>Through their care and support, they taught me many lessons about strength, perseverance, and never giving up during difficult times. They have been my biggest source of encouragement and have helped me become stronger as a person. Looking back at my childhood, I feel grateful for every experience because each one has shaped who I am today. My family, my memories at my grandfather’s ranch, and the values I learned while growing up will always be an important part of my life and of the person I continue becoming every day.</p>
+          </div>
+
+          <div class="tl-photo">
+            <!-- Replace: <img src="img/ch1-home.jpg" alt="Family at home"> -->
+            <div class="ph-block">
+              <span class="ph-icon"></span>
+              <span class="ph-label"></span>
+              <small class="ph-note"><img src="lamora.jpeg" alt=""></small>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CHAPTER 2 — CHALLENGES
+  ═══════════════════════════════════ -->
+  <section class="section sec--blush" id="challenges">
+    <div class="container">
+
+      <header class="sec-header">
+        <h2 class="sec-title">My personal challenges</h2>
+      </header>
+
+      <!-- Featured — My Mom -->
+      <div class="feature-card">
+        <div class="feature-card__photo">
+          <!-- Replace: <img src="img/ch2-mommy.jpg" alt="mommy"> -->
+          <div class="ph-block ph-block--tall">
+            <span class="ph-icon"></span>
+            <span class="ph-label">My most challenging moment</span>
+            <small class="ph-note"><img src="mama.jpeg" alt=""></small>
+          </div>
+        </div>
+        <div class="feature-card__body">
+          <p>At the age of 10, I went through a very difficult period in my life because of personal circumstances. During that time, I was unable to see my mother for an entire year. It was one of the hardest experiences I had ever faced at such a young age. I went through moments and emotions that no child should ever have to experience. I felt sadness, confusion, and pain, and there were many days when I struggled to understand why things were happening the way they were.
+
+Even though it was a difficult stage in my life, it also made me stronger and taught me important lessons. During those moments, I learned how to be resilient and appreciate the people who stayed by my side and supported me. Although those experiences were painful, they became a part of my story and helped shape the person I am today.</p>
+        </div>
+      </div>
+
+     
+
+  <!-- ═══════════════════════════════════
+       CHAPTER 3 — ACHIEVEMENTS
+  ═══════════════════════════════════ -->
+  <section class="section sec--lavender" id="achievements">
+    <div class="container">
+
+      <header class="sec-header">
+        <h2 class="sec-title">Achievements</h2>
+      </header>
+
+
+      <div class="achieve-grid">
+
+        <article class="achieve-card">
+          <div>
+            <span class="achieve-era">My High School years</span>
+            <p>y high school years became some of the best years of my life, especially in terms of learning and friendships. During that stage, I was able to grow both academically and personally. I learned many new things that helped me develop my skills and better understand the person I wanted to become in the future. Every challenge, class, and experience taught me valuable lessons that I will always carry with me.
+
+At the same time, I met amazing people who became an important part of my life. I created friendships that brought me happiness, support, and unforgettable memories. We shared laughter, experiences, challenges, and moments that made those years special. My high school years were not only about education, but also about discovering myself, building meaningful relationships, and creating memories that I will always cherish.</p>
+          </div>
+        </article>
+
+      </div><!-- /achieve-grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CHAPTER 4 — WHO I AM RIGHT NOW
+  ═══════════════════════════════════ -->
+  <section class="section sec--ivory" id="today">
+    <div class="container">
+
+      <header class="sec-header">
+        <h2 class="sec-title">Who I Am <em>Right Now</em></h2>
+          </header>
+
+      <div class="today-layout">
+
+        <!-- Portrait column -->
+        <div class="today-portrait">
+          <div class="today-portrait__frame">
+            <!-- Replace: <img src="img/portrait.jpg" alt="11,jpeg"> -->
+            <div class="ph-block ph-block--portrait">
+              <span class="ph-icon">❤️</span>
+              <span class="ph-label">My best friend</span>
+              <small class="ph-note"><img src="8.jpeg" alt=""></small>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <!-- Narrative column -->
+        <div class="today-body">
+          <p class="today-text">Today, I am a stronger, more mature, and determined person because of everything I have experienced throughout my life. Every stage of my journey, including both happy and difficult moments, has helped shape the person I am today. I consider myself someone who values family, friendship, respect, and hard work because these are principles that have guided me throughout my life.
+
+I am also a caring and responsible person who always tries to learn and improve every day. I enjoy spending time with the people I love because they are an important part of my life and my happiness. I believe that every experience has a purpose and that every challenge helps us grow. Even though I still have many dreams and goals to accomplish, I continue moving forward with hope, determination, and gratitude for everything life has taught me.</p>
+
+          
+      </div><!-- /today-layout -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CHAPTER 5 — MY FUTURE
+  ═══════════════════════════════════ -->
+  <section class="section sec--mauve" id="future">
+    <div class="container">
+
+      <header class="sec-header">
+        <h2 class="sec-title">My Future me <em></em></h2>
+      </header>
+
+      <div class="future-layout">
+
+        <!-- Narrative -->
+        <div class="future-body">
+          <h3 class="future-heading"></h3>
+          <p>I plan to study Industrial Engineering, a field that excites me because it combines problem-solving, efficiency, and innovation. Alongside that, I aspire to take a course in finance, so I can better understand how to manage and grow businesses. If possible, I would also love to study architecture, as I have always admired the creativity and structure behind design. My ultimate dream is to have my own business—one where I can be independent, responsible for my future, and not rely on others financially. I want to build something meaningful—something that will provide for my future generations and leave a legacy. At the same time, I also dream of forming a family. I hope one day to become a mother, to create a warm and loving home, and to raise a new generation</p>
+        </div>
+
+        <!-- Dream cards -->
+        <div class="dream-col">
+
+          <div class="dream-card">
+            <div class="dream-card__photo">
+              <!-- Replace: <img src="img/future-med.jpg" alt="career"> -->
+              <div class="ph-block ph-block--dream">
+                <small class="ph-note"><img src="11.jpeg" alt=""></small>
+              </div>
+            </div>
+            
+          </div>
+
+        </div><!-- /dream-col -->
+      </div><!-- /future-layout -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       Conclusion
+  ═══════════════════════════════════ -->
+  <section class="section sec--plum" id="Conclusion">
+    <div class="container">
+
+      <header class="sec-header sec-header--light">
+        <h2 class="sec-title sec-title--light">Conclusion <em></em></h2>
+      </header>
+
+      <div class="letter-wrap">
+        <div class="letter">
+
+          <p>Today, I am a stronger, more mature, and determined person because of everything I have experienced throughout my life. Every stage of my journey, including both happy and difficult moments, has helped shape the person I am today. I consider myself someone who values family, friendship, respect, and hard work because these are principles that have guided me throughout my life.
+
+I am also a caring and responsible person who always tries to learn and improve every day. I enjoy spending time with the people I love because they are an important part of my life and my happiness. I believe that every experience has a purpose and that every challenge helps us grow. Even though I still have many dreams and goals to accomplish, I continue moving forward with hope, determination, and gratitude for everything life has taught me.</p>
+
+          <p class="letter__sig">Sofia Montiel</p>
+        </div>
+
+        
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       GALLERY
+  ═══════════════════════════════════ -->
+  <section class="section sec--gallery" id="gallery">
+    <div class="container">
+
+      <header class="sec-header">
+        <span class="chapter-tag">Gallery</span>
+        <h2 class="sec-title">My memories <em></em></h2>
+      </header>
+
+      <!--
+        GALLERY IMAGE GUIDE
+        ─────────────────────────────────────────────────────────
+        To replace each placeholder:
+          1. Remove the <div class="gal-ph">…</div>
+          2. Add: <img src="img/gallery-XX.jpg" alt="Caption">
+        The CSS handles sizing, hover zoom, and caption overlay.
+        ─────────────────────────────────────────────────────────
+      -->
+      <div class="gallery">
+
+        <figure class="gal-item gal-item--tall">
+          <div class="gal-ph"><span>❤️</span><strong> Memories</strong><small><img src="zayan.jpeg" alt=""></small></div>
+          <figcaption> Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="ximena.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="abuelos.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item gal-item--wide">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="chamacos.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item gal-item--tall">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="hashem.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="12.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="anonuevo.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item gal-item--wide">
+          <div class="gal-ph"><span></span><strong>Memories</strong><small><img src="14.jpeg" alt=""></small></div>
+          <figcaption></figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span></span><strong>Memories</strong><small><img src="15.jpeg" alt=""></small></div>
+          <figcaption></figcaption>
+        </figure>
+
+        <figure class="gal-item">
+          <div class="gal-ph"><span>❤️</span><strong>Memories</strong><small><img src="16.jpeg" alt=""></small></div>
+          <figcaption>Memories</figcaption>
+        </figure>
+
+        <figure class="gal-item gal-item--tall">
+          <div class="gal-ph"><span></span><strong>Memories</strong><small><img src="17.jpeg" alt=""></small></div>
+          <figcaption></figcaption>
+        </figure>
+
+
+      </div><!-- /gallery -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <h3 class="footer__name">Sofia Alejandra Montiel Hernandez</h3>
+        </div>
+
+        
+
+        
+
+      </div><!-- /footer__grid -->
+
+      <div class="footer__bottom">
+        <p>© 2025 Sofia Alejandra Montiel Hernandez &nbsp;·&nbsp; Cananea, Sonora, México</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+
+</body>
+</html>
